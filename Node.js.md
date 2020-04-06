@@ -1,13 +1,12 @@
 # Node.js　のインストール
-$ cd
-$ git clone git://github.com/creationix/nvm.git .nvm
-$ source ~/.nvm/nvm.sh
-$ nvm ls-remote
-$ nvm install v12.16.1
-$ node -v
-$ npm update -g
-$ sudo dnf install vim
+$ cd <br>
+$ git clone git://github.com/creationix/nvm.git .nvm <br>
+$ source ~/.nvm/nvm.sh <br>
+$ nvm ls-remote <br>
+$ nvm install v12.16.1 <br>
+$ node -v <br>
+$ npm update -g <br>
+$ sudo dnf install vim <br>
 
 ## ショートカットコマンドの作成
-###例
 $ alias vi='vim'
